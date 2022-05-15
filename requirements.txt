@@ -1,5 +1,2 @@
 Flask
 pyimgur
-requests
-json
-base64
