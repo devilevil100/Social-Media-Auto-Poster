@@ -8,7 +8,7 @@ from base64 import b64encode
 def postFacebookQuote(caption):
     page_id_1 = 104983414515616
 
-    facebook_access_token_1 ='EAA7tDWUReZBsBAFauxZAnVkBabsBsMGsKQ1MEE4cA83jOVlZAVn74jcPvaUXqU06PxYguWXtfFBEVyN3hBL1hLvDLTdfN4qfrFBfZBfWn9cxOZCGBgGGBndcnZAAC0un48HCLbcCp7muAO1MaQrLgkuNTZBKY2NKoyGNPf5G8OxSdsTvhZCVwZCMmhPHlNrn9DSkZD'
+    facebook_access_token_1 ='EAA7tDWUReZBsBAGjZBOyvN04QYSomKJjUkRr39XQSvpSeZBHdjO0JbxWY5UMTHWhLEC6wN0gZCIh5sCJS53E3RvQZBVZAvdvZBt9SkzE5U8ZB339g6U7HwhRGqeKtrGxYdntqCsnygrhVoqiSDFtmS57VpKW59eZAKOnqtdaM2jFnMZC5NYhFapwR8Or50wwepqZA4ZD'
     post_url = 'https://graph.facebook.com/v10.0/{}/feed'.format(page_id_1)
     payload = {
     'message': caption,
@@ -19,7 +19,7 @@ def postFacebookQuote(caption):
 def postFacebookImage(imagelink, caption):
     page_id_1 = 104983414515616
 
-    facebook_access_token_1 ='EAA7tDWUReZBsBAFauxZAnVkBabsBsMGsKQ1MEE4cA83jOVlZAVn74jcPvaUXqU06PxYguWXtfFBEVyN3hBL1hLvDLTdfN4qfrFBfZBfWn9cxOZCGBgGGBndcnZAAC0un48HCLbcCp7muAO1MaQrLgkuNTZBKY2NKoyGNPf5G8OxSdsTvhZCVwZCMmhPHlNrn9DSkZD'
+    facebook_access_token_1 ='EAA7tDWUReZBsBAGjZBOyvN04QYSomKJjUkRr39XQSvpSeZBHdjO0JbxWY5UMTHWhLEC6wN0gZCIh5sCJS53E3RvQZBVZAvdvZBt9SkzE5U8ZB339g6U7HwhRGqeKtrGxYdntqCsnygrhVoqiSDFtmS57VpKW59eZAKOnqtdaM2jFnMZC5NYhFapwR8Or50wwepqZA4ZD'
 
     post_url = 'https://graph.facebook.com/v10.0/{}/photos'.format(page_id_1)
     payload = {
@@ -35,7 +35,7 @@ def postInstagramQuote(imagelink, caption):
     payload = {
     'image_url': imagelink,
     'caption': caption,#career #hiring #jobs #job #jobssouthafrica #hiringnow,
-    'access_token': 'EAA7tDWUReZBsBAFauxZAnVkBabsBsMGsKQ1MEE4cA83jOVlZAVn74jcPvaUXqU06PxYguWXtfFBEVyN3hBL1hLvDLTdfN4qfrFBfZBfWn9cxOZCGBgGGBndcnZAAC0un48HCLbcCp7muAO1MaQrLgkuNTZBKY2NKoyGNPf5G8OxSdsTvhZCVwZCMmhPHlNrn9DSkZD'
+    'access_token': 'EAA7tDWUReZBsBAGjZBOyvN04QYSomKJjUkRr39XQSvpSeZBHdjO0JbxWY5UMTHWhLEC6wN0gZCIh5sCJS53E3RvQZBVZAvdvZBt9SkzE5U8ZB339g6U7HwhRGqeKtrGxYdntqCsnygrhVoqiSDFtmS57VpKW59eZAKOnqtdaM2jFnMZC5NYhFapwR8Or50wwepqZA4ZD'
     }
     r = requests.post(post_url, data=payload)
     print(r.text)
@@ -45,7 +45,7 @@ def postInstagramQuote(imagelink, caption):
         second_url = 'https://graph.facebook.com/v10.0/{}/media_publish'.format(17841436525643570)
         second_payload = {
         'creation_id': creation_id,
-        'access_token': 'EAA7tDWUReZBsBAFauxZAnVkBabsBsMGsKQ1MEE4cA83jOVlZAVn74jcPvaUXqU06PxYguWXtfFBEVyN3hBL1hLvDLTdfN4qfrFBfZBfWn9cxOZCGBgGGBndcnZAAC0un48HCLbcCp7muAO1MaQrLgkuNTZBKY2NKoyGNPf5G8OxSdsTvhZCVwZCMmhPHlNrn9DSkZD'
+        'access_token': 'EAA7tDWUReZBsBAGjZBOyvN04QYSomKJjUkRr39XQSvpSeZBHdjO0JbxWY5UMTHWhLEC6wN0gZCIh5sCJS53E3RvQZBVZAvdvZBt9SkzE5U8ZB339g6U7HwhRGqeKtrGxYdntqCsnygrhVoqiSDFtmS57VpKW59eZAKOnqtdaM2jFnMZC5NYhFapwR8Or50wwepqZA4ZD'
         }
         r = requests.post(second_url, data=second_payload)
         print(r.text)
