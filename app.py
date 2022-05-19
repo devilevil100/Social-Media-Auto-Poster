@@ -2,9 +2,9 @@ import requests
 from flask import Flask, render_template, request
 import pyimgur
 import json
-from base64 import b64encode
-
-
+from base64 import b64encode,b64decode
+from PIL import Image
+import io
 def postFacebookQuote(caption):
     page_id_1 = 104983414515616
 
@@ -67,8 +67,17 @@ def hello_world():
         if request.files['file'].filename != '':
 
             data = b64encode(request.files['file'].read())
+
             im = pyimgur.Imgur('58b5cfe926aab2d')
-            uploaded_image = im._send_request('https://api.imgur.com/3/image', method='POST', params={'image': data})
+            buffer = io.BytesIO()
+            imgdata = b64decode(data)
+            img = Image.open(io.BytesIO(imgdata))
+            new_img = img.resize((1080, 1350 ))  # x, y
+            new_img.save(buffer, format="PNG")
+            img_b64 = b64encode(buffer.getvalue())
+
+            uploaded_image = im._send_request('https://api.imgur.com/3/image', method='POST', params={'image': img_b64})
+
             imagelink = uploaded_image['link']
         if venue == "insta":
             postInstagramQuote(imagelink, caption)
